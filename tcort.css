@@ -1,5 +1,5 @@
 /*
-    Copyright (c) 2023 Thomas Cort <linuxgeek@gmail.com>
+    Copyright (c) 2023, 2026 Thomas Cort <linuxgeek@gmail.com>
 
     Permission to use, copy, modify, and distribute this software for any
     purpose with or without fee is hereby granted, provided that the above
@@ -15,8 +15,16 @@
  */
 
 /*
-    Version 2023.10.10a
+    Version 2026.12.06a
  */
+
+@font-face {
+    font-family: "TCort Mono";
+    src: url("TCortMono-Regular.woff2") format("woff2"), url("TCortMono-Regular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
 
 body {
 	font-family: "Trebuchet MS", Verdana, "Lucida Sans", Arial, Geneva, Helvetica, Helv, "Myriad Web", Syntax, sans-serif;
@@ -261,5 +269,5 @@ progress {
     -webkit-font-feature-settings: "liga" on, "calt" on;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
-    font-family: 'Roboto Mono';
+    font-family: "TCort Mono";
 }
